@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <h1>{{ page_title }}</h1>
+        <form method="POST">
+            <label>Event Title *</label>
+            <input type="text" name="title" required value="{{ event['title'] if event else '' }}">
+
+            <label>Description</label>
+            <textarea name="description">{{ event['description'] if event else '' }}</textarea>
+
+            <label>Event Date *</label>
+            <input type="date" name="event_date" required value="{{ event['event_date'] if event else '' }}">
+
+            <label>Event Time *</label>
+            <input type="time" name="event_time" required value="{{ event['event_time'] if event else '' }}">
+
+            <label>Reminder (minutes before event)</label>
+            <input type="number" name="reminder_minutes" min="0" value="{{ event['reminder_minutes'] if event else 15 }}">
+
+            <button class="button" type="submit">Save Event</button>
+            <a href="{{ url_for('home') }}">Cancel</a>
+        </form>
+    </main>
+</body>
+</html>
