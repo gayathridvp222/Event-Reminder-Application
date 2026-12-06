@@ -1,49 +1,29 @@
-# Event-Reminder-Application
-Software Engineering PBL Project – Event Reminder Application
 # Event Reminder Application
 
-## Software Engineering – Project-Based Learning (PBL)
+Software Engineering PBL project.
 
-### Project Overview
-The Event Reminder Application is designed to help users organize, manage and remember important events and scheduled activities.
+## Features
+- Add, view, edit and delete events
+- Store event title, description, date, time and reminder lead time
+- View events ordered by date and time
+- JSON API to list, create and delete events
 
-### Main Features
-- User Registration and Login
-- Add New Events
-- View Upcoming Events
-- Edit Event Details
-- Delete Events
-- Set Event Reminders
-- Search Events
-- Manage Scheduled Activities
+## Technologies
+- Python and Flask
+- HTML and CSS
+- SQLite database
 
-### Technologies
-- HTML
-- CSS
-- JavaScript
-- Bootstrap
-- Python Flask
-- MySQL / SQLite (refer to the actual implementation configuration)
-- Git and GitHub
+## Run locally
+1. Install Python 3.
+2. Open a terminal in this project folder.
+3. Install dependencies: `pip install -r requirements.txt`
+4. Start the application: `python app.py`
+5. Open `http://127.0.0.1:5000` in your browser.
 
-### Project Materials
-1. Project Documentation (Report)
-2. Project Presentation
-3. Source Code Snippets
-4. API Documentation (if applicable)
+The SQLite database file `events.db` is created automatically when the app starts.
 
-### Project Team
-- D. Prathyusha
-- D. Eldad Satwik
-- D. Nakshatramala
-- D.V.P. Gayathri
-- D. Sai Mahesh
-
-### Academic Details
-II B.Tech – I Semester  
-CSE (AI & ML)  
-Academic Year: 2026–27
-
-### Conclusion
-The Event Reminder Application provides an organized platform for managing events, scheduling activities and receiving timely reminders.
-
+## Project contents
+- `app.py`: Flask routes, database setup and JSON API
+- `templates/`: HTML pages
+- `static/style.css`: page styling
+- `APIs/API-Documentation.md`: API route documentation
